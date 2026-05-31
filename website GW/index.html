@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+
+<html class="light" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Vina Arum Monica | Portfolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Plus+Jakarta+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                "error": "#ba1a1a",
+                "on-surface": "#111c2d",
+                "on-tertiary-container": "#d7d9db",
+                "surface-variant": "#d8e3fb",
+                "surface-container-low": "#f0f3ff",
+                "outline-variant": "#c2c6d5",
+                "surface-dim": "#cfdaf2",
+                "surface": "#f9f9ff",
+                "primary-fixed": "#d7e2ff",
+                "on-primary-fixed-variant": "#004492",
+                "inverse-primary": "#acc7ff",
+                "inverse-surface": "#263143",
+                "on-tertiary-fixed-variant": "#444749",
+                "surface-bright": "#f9f9ff",
+                "secondary-fixed-dim": "#47d6ff",
+                "on-primary-container": "#c8d8ff",
+                "tertiary-fixed-dim": "#c4c7c9",
+                "surface-container-highest": "#d8e3fb",
+                "primary": "#004492",
+                "background": "#f9f9ff",
+                "inverse-on-surface": "#ecf1ff",
+                "primary-container": "#005bbf",
+                "tertiary-container": "#5c5f61",
+                "on-error": "#ffffff",
+                "on-primary-fixed": "#001a40",
+                "on-error-container": "#93000a",
+                "on-secondary": "#ffffff",
+                "primary-fixed-dim": "#acc7ff",
+                "error-container": "#ffdad6",
+                "on-primary": "#ffffff",
+                "surface-tint": "#005bbf",
+                "on-secondary-container": "#00566a",
+                "surface-container": "#e7eeff",
+                "on-secondary-fixed": "#001f28",
+                "on-tertiary-fixed": "#191c1e",
+                "secondary": "#00677f",
+                "surface-container-lowest": "#ffffff",
+                "outline": "#727784",
+                "on-surface-variant": "#424753",
+                "surface-container-high": "#dee8ff",
+                "secondary-container": "#00d2ff",
+                "tertiary": "#444749",
+                "on-secondary-fixed-variant": "#004e60",
+                "secondary-fixed": "#b6ebff",
+                "on-tertiary": "#ffffff",
+                "tertiary-fixed": "#e0e3e5",
+                "on-background": "#111c2d"
+            },
+            "borderRadius": {
+                "DEFAULT": "0.25rem",
+                "lg": "0.5rem",
+                "xl": "0.75rem",
+                "full": "9999px"
+            },
+            "spacing": {
+                "section-gap-mobile": "64px",
+                "margin-mobile": "16px",
+                "section-gap-desktop": "120px",
+                "container-max": "1200px",
+                "gutter": "24px"
+            },
+            "fontFamily": {
+                "headline-xl-mobile": ["Manrope"],
+                "label-sm": ["Manrope"],
+                "headline-xl": ["Manrope"],
+                "body-md": ["Plus Jakarta Sans"],
+                "headline-lg": ["Manrope"],
+                "body-lg": ["Plus Jakarta Sans"],
+                "headline-md": ["Manrope"]
+            },
+            "fontSize": {
+                "headline-xl-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "800"}],
+                "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                "headline-xl": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .glass-effect {
+        backdrop-filter: blur(10px);
+        background: rgba(255, 255, 255, 0.8);
+      }
+      .scroll-mt-header {
+        scroll-margin-top: 100px;
+      }
+    </style>
+</head>
+<body class="bg-background text-on-surface selection:bg-primary-fixed-dim selection:text-on-primary-fixed">
+<!-- TopNavBar -->
+<header class="sticky top-0 w-full z-50 bg-white/80 backdrop-blur-md dark:bg-inverse-surface/80 border-b border-outline-variant/30 shadow-sm">
+<nav class="flex justify-between items-center px-6 py-4 md:px-24 max-w-[1440px] mx-auto">
+<div class="font-headline-md text-headline-md font-bold text-primary dark:text-inverse-primary">Vina Arum Monica</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-primary dark:text-inverse-primary border-b-2 border-primary font-bold pb-1 transition-all duration-300" href="#home">Home</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors duration-200" href="#about">About</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors duration-200" href="#skills">Skills</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors duration-200" href="#projects">Projects</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors duration-200" href="#achievements">Achievements</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors duration-200" href="#contact">Contact</a>
+<a class="px-6 py-2 bg-primary-container text-on-primary rounded-lg font-bold hover:bg-primary transition-all duration-300 active:scale-95" href="https://wa.me/6282373610637" target="_blank">Hire Me</a>
+</div>
+<!-- Mobile Menu Toggle (Simplified for functional UI) -->
+<button class="md:hidden p-2 hover:bg-primary/5 rounded-lg">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</nav>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="max-w-[1440px] mx-auto px-6 md:px-24 py-12 md:py-24 grid grid-cols-1 md:grid-cols-2 gap-12 items-center" id="home">
+<div class="order-2 md:order-1">
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-widest mb-4 block">Portofolio</span>
+<h1 class="font-headline-xl-mobile md:font-headline-xl text-headline-xl-mobile md:text-headline-xl text-on-surface mb-6 leading-tight">
+                    Communication, Media &amp; <span class="text-primary">Publik Speaking</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-10 max-w-lg">
+                    Saya merupakan mahasiswa program studi Ilmu Komunikasi yang tertarik di bidang broadcasting, publik speaking, perfilman, dan komunikasi digital serta terus mengembangkan karya dan pengalaman di bidang media.
+                </p>
+<div class="flex flex-wrap gap-4">
+<a class="px-8 py-3 bg-primary text-on-primary rounded-lg font-bold hover:shadow-lg transition-all transform hover:-translate-y-1" href="#projects">Lihat Project</a>
+<a class="px-8 py-3 border-2 border-primary text-primary rounded-lg font-bold hover:bg-primary/5 transition-all" href="#contact">Kontak Saya</a>
+</div>
+</div>
+<div class="order-1 md:order-2 flex justify-center relative">
+<div class="absolute -z-10 w-64 h-64 md:w-96 md:h-96 bg-primary-fixed-dim/30 rounded-full blur-3xl animate-pulse"></div>
+<div class="relative group">
+<img alt="Vina Arum Monica Profile" class="w-full max-w-[400px] rounded-2xl shadow-2xl transition-transform duration-500 group-hover:scale-[1.02]" src="assets/vina.jpg" loading="lazy"/>
+<div class="absolute inset-0 rounded-2xl border-2 border-primary/20 pointer-events-none"></div>
+</div>
+</div>
+</section>
+<!-- About & Education Section -->
+<section class="bg-surface-container-lowest py-24 scroll-mt-header" id="about">
+<div class="max-w-[1440px] mx-auto px-6 md:px-24">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-12">
+<div class="md:col-span-7">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-6">Tentang Saya</h2>
+<div class="space-y-6">
+<p class="font-body-lg text-body-lg text-on-surface leading-relaxed">
+                                Halo! Saya <span class="font-bold">Vina Arum Monica</span>. Saya lulusan SMKN 1 Kotabumi Jurusan Multimedia tahun 2024 dengan predikat salah satu lulusan terbaik. Kegemaran saya dalam membaca, mendengarkan musik, dan menulis telah membentuk cara saya bercerita melalui media visual dan audio.
+                            </p>
+<p class="font-body-lg text-body-lg text-on-surface leading-relaxed">
+                                Saat ini saya sedang menempuh pendidikan tinggi di <span class="font-bold">Universitas Muhammadiyah Kotabumi</span> dengan program studi Ilmu Komunikasi untuk memperdalam pemahaman saya tentang strategi media dan interaksi manusia.
+                            </p>
+</div>
+</div>
+<div class="md:col-span-5 bg-surface-container rounded-2xl p-8 shadow-sm">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">school</span>
+                            Pendidikan
+                        </h3>
+<div class="space-y-8 relative before:absolute before:left-[11px] before:top-4 before:bottom-4 before:w-[2px] before:bg-outline-variant">
+<div class="pl-10 relative">
+<div class="absolute left-0 top-1 w-6 h-6 bg-primary rounded-full flex items-center justify-center border-4 border-surface"></div>
+<span class="font-label-sm text-label-sm text-primary">2021 - 2024</span>
+<h4 class="font-bold text-on-surface">SMKN 1 KOTABUMI</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Jurusan Multimedia</p>
+</div>
+<div class="pl-10 relative">
+<div class="absolute left-0 top-1 w-6 h-6 bg-primary rounded-full flex items-center justify-center border-4 border-surface"></div>
+<span class="font-label-sm text-label-sm text-primary">2025 - Sekarang</span>
+<h4 class="font-bold text-on-surface">Universitas Muhammadiyah Kotabumi</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Prodi Ilmu Komunikasi</p>
+</div>
+<div class="pl-10 relative">
+<div class="absolute left-0 top-1 w-6 h-6 bg-primary rounded-full flex items-center justify-center border-4 border-surface"></div>
+<span class="font-label-sm text-label-sm text-primary">2018 - 2021</span>
+<h4 class="font-bold text-on-surface">SMP NEGERI 3 NEGERI AGUNG</h4>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Experience Section (Bento Grid Style) -->
+<section class="py-24 max-w-[1440px] mx-auto px-6 md:px-24" id="experience">
+<h2 class="font-headline-lg text-headline-lg text-center mb-16">Pengalaman Profesional</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Exp 1 -->
+<div class="group bg-white p-8 rounded-xl border border-outline-variant/30 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+<div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center text-primary mb-6 group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined">radio</span>
+</div>
+<span class="text-primary font-bold text-sm block mb-2">Agustus 2021 - Januari 2024</span>
+<h3 class="font-headline-md text-headline-md mb-2">Studio Nesa TV</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">SMKN 1 Kotabumi</p>
+<ul class="font-body-md text-body-md text-on-surface-variant list-disc pl-4 space-y-1">
+<li>Host Podcast</li>
+<li>Presenter Berita</li>
+<li>Naskah &amp; Dubbing</li>
+</ul>
+</div>
+<!-- Exp 2 -->
+<div class="group bg-white p-8 rounded-xl border border-outline-variant/30 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 md:mt-8">
+<div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center text-primary mb-6 group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined">campaign</span>
+</div>
+<span class="text-primary font-bold text-sm block mb-2">Februari - Mei 2023</span>
+<h3 class="font-headline-md text-headline-md mb-2">KPU Kabupaten Lampung Utara</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">Bagian Humas (PKL)</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Bertanggung jawab atas dokumentasi visual dan koordinasi informasi publik selama masa praktik kerja lapangan.</p>
+</div>
+<!-- Exp 3 -->
+<div class="group bg-white p-8 rounded-xl border border-outline-variant/30 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+<div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center text-primary mb-6 group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined">school</span>
+</div>
+<span class="text-primary font-bold text-sm block mb-2">Mei 2024 - Juni 2026</span>
+<h3 class="font-headline-md text-headline-md mb-2">Ponpes Al Falah</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">Minhajul Karomah</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Bertugas sebagai tenaga pengajar honorer, mengaplikasikan kemampuan komunikasi dalam edukasi santri.</p>
+</div>
+<!-- Exp 4 -->
+<div class="group bg-white p-8 rounded-xl border border-outline-variant/30 hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2 md:mt-8">
+<div class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center text-primary mb-6 group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined">emoji_events</span>
+</div>
+<span class="text-primary font-bold text-sm block mb-2">2026</span>
+<h3 class="font-headline-md text-headline-md mb-2">Finalis Muli Mekhanai</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">Kab. Lampung Utara</p>
+</div>
+</div>
+</section>
+<!-- Skills Section -->
+<section class="bg-primary py-24 scroll-mt-header" id="skills">
+<div class="max-w-[1440px] mx-auto px-6 md:px-24">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-on-primary mb-8">Keahlian &amp; Kompetensi</h2>
+<div class="space-y-8">
+<div>
+<h3 class="text-on-primary mb-4 font-bold flex items-center gap-2">
+<span class="material-symbols-outlined">architecture</span> Hard Skill
+                                </h3>
+<div class="flex flex-wrap gap-3">
+<span class="px-4 py-2 bg-white/10 text-on-primary border border-white/20 rounded-full font-body-md">Adobe Photoshop</span>
+<span class="px-4 py-2 bg-white/10 text-on-primary border border-white/20 rounded-full font-body-md">Canva Design</span>
+<span class="px-4 py-2 bg-white/10 text-on-primary border border-white/20 rounded-full font-body-md">CapCut</span>
+<span class="px-4 py-2 bg-white/10 text-on-primary border border-white/20 rounded-full font-body-md">Digital Content</span>
+<span class="px-4 py-2 bg-white/10 text-on-primary border border-white/20 rounded-full font-body-md">Scriptwriting</span>
+<span class="px-4 py-2 bg-white/10 text-on-primary border border-white/20 rounded-full font-body-md">Microsoft Word</span>
+<span class="px-4 py-2 bg-white/10 text-on-primary border border-white/20 rounded-full font-body-md">Microsoft Excel</span>
+<span class="px-4 py-2 bg-white/10 text-on-primary border border-white/20 rounded-full font-body-md">Power Point</span>
+</div>
+</div>
+<div>
+<h3 class="text-on-primary mb-4 font-bold flex items-center gap-2">
+<span class="material-symbols-outlined">groups</span> Soft Skill
+                                </h3>
+<div class="flex flex-wrap gap-3">
+<span class="px-4 py-2 bg-white/10 text-on-primary border border-white/20 rounded-full font-body-md">Komunikatif</span>
+<span class="px-4 py-2 bg-white/10 text-on-primary border border-white/20 rounded-full font-body-md">Kreatif</span>
+<span class="px-4 py-2 bg-white/10 text-on-primary border border-white/20 rounded-full font-body-md">Problem Solving</span>
+<span class="px-4 py-2 bg-white/10 text-on-primary border border-white/20 rounded-full font-body-md">Manajemen</span>
+<span class="px-4 py-2 bg-white/10 text-on-primary border border-white/20 rounded-full font-body-md">Leadership</span>
+<span class="px-4 py-2 bg-white/10 text-on-primary border border-white/20 rounded-full font-body-md">Teamwork</span>
+<span class="px-4 py-2 bg-white/10 text-on-primary border border-white/20 rounded-full font-body-md">Adaptabilitas</span>
+<span class="px-4 py-2 bg-white/10 text-on-primary border border-white/20 rounded-full font-body-md">Percaya Diri</span>
+</div>
+</div>
+</div>
+</div>
+<div class="relative hidden md:block">
+<div class="grid grid-cols-2 gap-4">
+<div class="aspect-square bg-white/5 rounded-2xl border border-white/10 flex flex-col items-center justify-center text-on-primary transform translate-y-12">
+<span class="material-symbols-outlined text-4xl mb-2">videocam</span>
+<p class="text-sm font-bold">Produksi Film</p>
+</div>
+<div class="aspect-square bg-white/5 rounded-2xl border border-white/10 flex flex-col items-center justify-center text-on-primary">
+<span class="material-symbols-outlined text-4xl mb-2">mic</span>
+<p class="text-sm font-bold">Broadcasting</p>
+</div>
+<div class="aspect-square bg-white/5 rounded-2xl border border-white/10 flex flex-col items-center justify-center text-on-primary transform translate-y-12">
+<span class="material-symbols-outlined text-4xl mb-2">brush</span>
+<p class="text-sm font-bold">Desain Grafis</p>
+</div>
+<div class="aspect-square bg-white/5 rounded-2xl border border-white/10 flex flex-col items-center justify-center text-on-primary">
+<span class="material-symbols-outlined text-4xl mb-2">article</span>
+<p class="text-sm font-bold">Copywriting</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Projects Showcase Section -->
+<section class="py-24 max-w-[1440px] mx-auto px-6 md:px-24 scroll-mt-header" id="projects">
+<h2 class="font-headline-lg text-headline-lg mb-4">Galeri Project</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-12">Dokumentasi pembuatan film dan desain kreatif dari proyek terbaru saya.</p>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<div class="group overflow-hidden rounded-xl bg-white border border-outline-variant/30 shadow-sm hover:shadow-xl transition-all">
+<div class="aspect-video overflow-hidden">
+<img alt="Dokumentasi Film 1" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="assets/projects/Dokumentasi%20Project%20Film/WhatsApp%20Image%202026-05-31%20at%2015.33.12.jpeg" loading="lazy"/>
+</div>
+<div class="p-6">
+<h3 class="font-bold text-on-surface mb-2">Dokumentasi Produksi Film</h3>
+<p class="text-sm text-on-surface-variant">Momen saya sebagai aasisten sutradara dalam proses pengambilan gambar film dan kerja tim produksi.</p>
+</div>
+</div>
+<div class="group overflow-hidden rounded-xl bg-white border border-outline-variant/30 shadow-sm hover:shadow-xl transition-all">
+<div class="aspect-video overflow-hidden">
+<img alt="Dokumentasi Film 2" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="assets/projects/Dokumentasi%20Project%20Film/WhatsApp%20Image%202026-05-31%20at%2015.33.13.jpeg" loading="lazy"/>
+</div>
+<div class="p-6">
+<h3 class="font-bold text-on-surface mb-2">Behind the Scene</h3>
+<p class="text-sm text-on-surface-variant">Foto tim kreatif saat mempersiapkan scene dan peralatan sebelum take.</p>
+</div>
+</div>
+<div class="group overflow-hidden rounded-xl bg-white border border-outline-variant/30 shadow-sm hover:shadow-xl transition-all">
+<div class="aspect-video overflow-hidden">
+<img alt="Desain Visual 1" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="assets/projects/Draft%20Desain/morflax-studio-2026-05-03%2010.46.17.jpg" loading="lazy"/>
+</div>
+<div class="p-6">
+<h3 class="font-bold text-on-surface mb-2">Desain Baju</h3>
+<p class="text-sm text-on-surface-variant">Konsep desain grafis untuk identitas brand dan materi promosi.</p>
+</div>
+</div>
+<div class="group overflow-hidden rounded-xl bg-white border border-outline-variant/30 shadow-sm hover:shadow-xl transition-all">
+<div class="aspect-video overflow-hidden">
+<img alt="Desain Poster" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="assets/projects/Draft%20Desain/news%20tapis-film.jpeg" loading="lazy"/>
+</div>
+<div class="p-6">
+<h3 class="font-bold text-on-surface mb-2">Poster Medsos</h3>
+<p class="text-sm text-on-surface-variant">Hasil desain poster untuk informasi dan acara komunitas.</p>
+</div>
+</div>
+<div class="group overflow-hidden rounded-xl bg-white border border-outline-variant/30 shadow-sm hover:shadow-xl transition-all">
+<div class="aspect-video overflow-hidden">
+<img alt="Desain Visual 2" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="assets/projects/Draft%20Desain/umiyanti%20rev3.jpg" loading="lazy"/>
+</div>
+<div class="p-6">
+<h3 class="font-bold text-on-surface mb-2">Konsep Social Media</h3>
+<p class="text-sm text-on-surface-variant">Desain Browsur untuk konten dan promosi digital.</p>
+</div>
+</div>
+<div class="group overflow-hidden rounded-xl bg-white border border-outline-variant/30 shadow-sm hover:shadow-xl transition-all">
+<div class="aspect-video overflow-hidden">
+<img alt="Host Podcast" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" src="assets/projects/Dokumentasi Project Film/Screenshot (3).png" loading="lazy"/>
+</div>
+<div class="p-6">
+<h3 class="font-bold text-on-surface mb-2">Host Podcast</h3>
+<p class="text-sm text-on-surface-variant">Potret kegiatan menjadi host podcast, memperlihatkan dinamika presentasi dan interaksi audiens.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Gallery Vina Arum Monica Section -->
+<section class="py-24 max-w-[1440px] mx-auto px-6 md:px-24 scroll-mt-header" id="gallery-vina">
+<h2 class="font-headline-lg text-headline-lg mb-4">Galeri Vina Arum Monica</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-12">Kumpulan foto personal dan momen dokumentasi untuk menunjukkan perjalanan kreatif Vina.</p>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<div class="group overflow-hidden rounded-xl bg-white border border-outline-variant/30 shadow-sm hover:shadow-xl transition-all">
+<div class="aspect-[4/3] overflow-hidden">
+<img alt="Galeri Vina 1" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="assets/vina/IMG-20230617-WA0019.jpg" loading="lazy"/>
+</div>
+<div class="p-6">
+<h3 class="font-bold text-on-surface mb-2">Portrait PDD</h3>
+<p class="text-sm text-on-surface-variant">Kegiatan Vina saat berperan sebagai PDD dalam sebuah kegiatan di KPU Kabupaten Lampung Utara.</p>
+</div>
+</div>
+<div class="group overflow-hidden rounded-xl bg-white border border-outline-variant/30 shadow-sm hover:shadow-xl transition-all">
+<div class="aspect-[4/3] overflow-hidden">
+<img alt="Galeri Vina 2" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="assets/vina/IMG_0263.JPG" loading="lazy"/>
+</div>
+<div class="p-6">
+<h3 class="font-bold text-on-surface mb-2">Dokumentasi Kegiatan Akademik</h3>
+<p class="text-sm text-on-surface-variant">Mengabadikan momen krusial dalam acara yudisium FHIS 2026. Fokus dan ketelitian di balik lensa memastikan setiap momen penting yudisium terekam dengan baik untuk masa depan.</p>
+</div>
+</div>
+<div class="group overflow-hidden rounded-xl bg-white border border-outline-variant/30 shadow-sm hover:shadow-xl transition-all">
+<div class="aspect-[4/3] overflow-hidden">
+<img alt="Galeri Vina 3" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="assets/vina/IMG_1503.JPG" loading="lazy"/>
+</div>
+<div class="p-6">
+<h3 class="font-bold text-on-surface mb-2">Editor Di Balik Layar</h3>
+<p class="text-sm text-on-surface-variant">Moment editing video dan foto untuk keperluan dokumentasi.</p>
+</div>
+</div>
+<div class="group overflow-hidden rounded-xl bg-white border border-outline-variant/30 shadow-sm hover:shadow-xl transition-all">
+<div class="aspect-[4/3] overflow-hidden">
+<img alt="Galeri Vina 4" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="assets/vina/IMG_2929.JPG" loading="lazy"/>
+</div>
+<div class="p-6">
+<h3 class="font-bold text-on-surface mb-2">Foto Kegiatan</h3>
+<p class="text-sm text-on-surface-variant">Dokumentasi Vina saat mengikuti praktik kerja lapangan di KPU Kabupaten Lampung Utara.</p>
+</div>
+</div>
+<div class="group overflow-hidden rounded-xl bg-white border border-outline-variant/30 shadow-sm hover:shadow-xl transition-all">
+<div class="aspect-[4/3] overflow-hidden">
+<img alt="Galeri Vina 6" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="assets/vina/WhatsApp%20Image%202026-05-10%20at%2008.47.51%20(1).jpeg" loading="lazy"/>
+</div>
+<div class="p-6">
+<h3 class="font-bold text-on-surface mb-2">Muli Mekhanai</h3>
+<p class="text-sm text-on-surface-variant">Potret Vina di malam grand final saat menjadi finalis muli mekhanai kabupaten Lampung Utara tahun 2026.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Achievements & Certificates Section -->
+<section class="py-24 bg-surface-container-low scroll-mt-header" id="achievements">
+<div class="max-w-[1440px] mx-auto px-6 md:px-24">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-4">Prestasi</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">Prestasi yang saya peroleh dengan dukungan dan kerja keras.</p>
+</div>
+<div class="space-y-6">
+<div class="flex gap-6 items-start bg-white p-6 rounded-xl shadow-sm hover:shadow-md transition-shadow">
+<div class="text-primary-container"><span class="material-symbols-outlined text-4xl" style="font-variation-settings: 'FILL' 1;">workspace_premium</span></div>
+<div>
+<h4 class="font-bold text-headline-md mb-1">Lulusan Terbaik 2024</h4>
+<p class="text-on-surface-variant">Meraih predikat salah satu lulusan terbaik dari SMKN 1 Kotabumi.</p>
+</div>
+</div>
+<div class="flex gap-6 items-start bg-white p-6 rounded-xl shadow-sm hover:shadow-md transition-shadow">
+<div class="text-primary-container"><span class="material-symbols-outlined text-4xl" style="font-variation-settings: 'FILL' 1;">military_tech</span></div>
+<div>
+<h4 class="font-bold text-headline-md mb-1">Peringkat Pertama</h4>
+<p class="text-on-surface-variant">Mempertahankan peringkat 1 selama 6 semester berturut-turut.</p>
+</div>
+</div>
+<div class="flex gap-6 items-start bg-white p-6 rounded-xl shadow-sm hover:shadow-md transition-shadow">
+<div class="text-primary-container"><span class="material-symbols-outlined text-4xl" style="font-variation-settings: 'FILL' 1;">movie</span></div>
+<div>
+<h4 class="font-bold text-headline-md mb-1">Prestasi Festival Film</h4>
+<p class="text-on-surface-variant mb-2">• Nominasi film pelajar terbaik Lampung Festival Lampung 2023 sebagai crew produksi.</p>
+<p class="text-on-surface-variant">• Nominasi Film Favorit Lampung Festival Film Lampung 2026 sebagai ide cerita dan astrada.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="py-24 max-w-[1440px] mx-auto px-6 md:px-24 scroll-mt-header" id="contact">
+<div class="bg-primary rounded-3xl overflow-hidden shadow-2xl flex flex-col md:flex-row">
+<div class="p-12 md:p-20 text-on-primary flex-1">
+<h2 class="font-headline-lg text-headline-lg mb-8">Mari Terhubung</h2>
+<div class="space-y-8">
+<div class="flex items-center gap-6">
+<div class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center border border-white/20">
+<span class="material-symbols-outlined">location_on</span>
+</div>
+<div>
+<p class="font-label-sm uppercase tracking-widest opacity-70">Lokasi</p>
+<p class="font-body-lg">Jl. Pasar Minggu, Kali Papan, Kec. Negeri Agung, Lampung.</p>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<div class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center border border-white/20">
+<span class="material-symbols-outlined">call</span>
+</div>
+<div>
+<p class="font-label-sm uppercase tracking-widest opacity-70">Telepon</p>
+<p class="font-body-lg">+62 823-7361-0637</p>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<div class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center border border-white/20">
+<span class="material-symbols-outlined">mail</span>
+</div>
+<div>
+<p class="font-label-sm uppercase tracking-widest opacity-70">Email</p>
+<p class="font-body-lg">vinaarummonica@gmail.com</p>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<div class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center border border-white/20">
+<span class="material-symbols-outlined">photo_camera</span>
+</div>
+<div>
+<p class="font-label-sm uppercase tracking-widest opacity-70">Instagram</p>
+<p class="font-body-lg">@vnaa731</p>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<div class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center border border-white/20">
+<span class="material-symbols-outlined">work</span>
+</div>
+<div>
+<p class="font-label-sm uppercase tracking-widest opacity-70">LinkedIn</p>
+<p class="font-body-lg">Vina Arum Monica</p>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-white p-12 md:p-20 flex-1">
+<form class="space-y-6">
+<div>
+<label class="block font-label-sm text-on-surface-variant mb-2">Nama Lengkap</label>
+<input class="w-full px-0 py-3 bg-transparent border-b-2 border-outline focus:border-primary outline-none transition-colors" placeholder="Masukkan nama Anda" type="text"/>
+</div>
+<div>
+<label class="block font-label-sm text-on-surface-variant mb-2">Email</label>
+<input class="w-full px-0 py-3 bg-transparent border-b-2 border-outline focus:border-primary outline-none transition-colors" placeholder="email@contoh.com" type="email"/>
+</div>
+<div>
+<label class="block font-label-sm text-on-surface-variant mb-2">Pesan</label>
+<textarea class="w-full px-0 py-3 bg-transparent border-b-2 border-outline focus:border-primary outline-none transition-colors" placeholder="Apa yang ingin Anda bicarakan?" rows="4"></textarea>
+</div>
+<button class="w-full py-4 bg-primary text-on-primary rounded-xl font-bold hover:bg-primary-container transition-all active:scale-95">Kirim Pesan</button>
+</form>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-16 px-6 md:px-24 flex flex-col md:flex-row justify-between items-center gap-8 bg-surface-container dark:bg-inverse-surface mt-[120px]">
+<div class="flex flex-col items-center md:items-start gap-2">
+<div class="font-headline-md text-headline-md font-extrabold text-primary dark:text-inverse-primary">Vina Arum Monica</div>
+<p class="font-label-sm text-label-sm text-on-surface-variant dark:text-surface-variant">@2025 Vina Arum Monica. Communication, Media &amp; Digital Content.</p>
+</div>
+<div class="flex gap-8">
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors focus:underline decoration-2 underline-offset-4" href="https://www.linkedin.com/in/vina-arum-monica-a288182ab?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank">LinkedIn</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors focus:underline decoration-2 underline-offset-4" href="https://www.instagram.com/vnaa731?igsh=dWl2ZWNoOHhmcTR4" target="_blank">Instagram</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors focus:underline decoration-2 underline-offset-4" href="#contact">Email</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors focus:underline decoration-2 underline-offset-4" href="#projects">Portfolio</a>
+</div>
+</footer>
+<script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Intersection Observer for highlighting active nav item
+        const sections = document.querySelectorAll('section[id]');
+        const navLinks = document.querySelectorAll('nav a[href^="#"]');
+
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (pageYOffset >= (sectionTop - 150)) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('text-primary', 'border-b-2', 'border-primary', 'font-bold');
+                link.classList.add('text-on-surface-variant');
+                if (link.getAttribute('href').slice(1) === current) {
+                    link.classList.add('text-primary', 'border-b-2', 'border-primary', 'font-bold');
+                    link.classList.remove('text-on-surface-variant');
+                }
+            });
+        });
+    </script>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="hidden fixed inset-0 bg-black/80 z-50 flex items-center justify-center p-4" style="display: none;">
+        <div class="relative max-w-4xl max-h-[90vh] flex items-center justify-center">
+            <button id="lightbox-close" class="absolute -top-12 right-0 text-white hover:text-gray-300 transition-colors">
+                <span class="material-symbols-outlined text-4xl">close</span>
+            </button>
+            <img id="lightbox-image" class="max-w-full max-h-[85vh] object-contain rounded-lg" alt="Full size image"/>
+        </div>
+    </div>
+
+    <script>
+        // Lightbox functionality
+        const lightbox = document.getElementById('lightbox');
+        const lightboxImage = document.getElementById('lightbox-image');
+        const lightboxClose = document.getElementById('lightbox-close');
+
+        // Add click handlers to all gallery images
+        document.querySelectorAll('[id^="projects"] img, [id^="gallery-vina"] img').forEach(img => {
+            img.style.cursor = 'pointer';
+            img.addEventListener('click', function() {
+                lightboxImage.src = this.src;
+                lightboxImage.alt = this.alt;
+                lightbox.style.display = 'flex';
+                document.body.style.overflow = 'hidden';
+            });
+        });
+
+        // Close lightbox when clicking close button
+        lightboxClose.addEventListener('click', function() {
+            lightbox.style.display = 'none';
+            document.body.style.overflow = 'auto';
+        });
+
+        // Close lightbox when clicking outside the image
+        lightbox.addEventListener('click', function(e) {
+            if (e.target === lightbox) {
+                lightbox.style.display = 'none';
+                document.body.style.overflow = 'auto';
+            }
+        });
+
+        // Close lightbox with Escape key
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape' && lightbox.style.display === 'flex') {
+                lightbox.style.display = 'none';
+                document.body.style.overflow = 'auto';
+            }
+        });
+    </script>
+</body></html>
